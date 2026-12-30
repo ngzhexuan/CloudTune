@@ -1,0 +1,13 @@
+# Copy this file to android/local.properties and fill in your local paths.
+# android/local.properties is gitignored and will NEVER be committed.
+
+sdk.dir=/path/to/Android/Sdk
+
+# Optional: Google Drive Android OAuth Client ID (leave blank for pure offline/LAN builds)
+# CLOUDTUNE_GDRIVE_ANDROID_CLIENT_ID=YOUR_ANDROID_CLIENT_ID.apps.googleusercontent.com
+
+# Optional: Release keystore signing config (falls back to debug signing if omitted)
+# CLOUDTUNE_KEYSTORE_FILE=cloudtune_release.jks
+# CLOUDTUNE_KEYSTORE_PASSWORD=your_store_password
+# CLOUDTUNE_KEY_ALIAS=cloudtune
+# CLOUDTUNE_KEY_PASSWORD=your_key_password

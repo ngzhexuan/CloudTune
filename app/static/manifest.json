@@ -1,0 +1,25 @@
+{
+  "name": "云韵音乐 - 个人双端音乐与驾车工作台",
+  "short_name": "云韵音乐",
+  "description": "仿网易云沉浸歌词体验、本地合集筛选切片与车载离线播放器",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111216",
+  "theme_color": "#111216",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

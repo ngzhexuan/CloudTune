@@ -1,0 +1,8 @@
+fastapi>=0.115.0
+uvicorn>=0.30.0
+mutagen>=1.47.0
+pillow>=10.0.0
+pystray>=0.19.5
+python-multipart>=0.0.9
+qrcode>=7.4.2
+requests>=2.31.0

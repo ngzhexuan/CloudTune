@@ -1,0 +1,48 @@
+# Local secrets, signing keys & personal credentials (NEVER commit!)
+local.properties
+android/local.properties
+desktop_oauth.local.json
+Data/
+*.jks
+*.keystore
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+
+# Personal media libraries & inbox folders
+Library/
+ToSort/
+Inbox/
+
+# Build artifacts, release packages & caches
+android/build/
+android/.gradle/
+build/
+build_exe_work/
+dist/
+release_out/
+*.apk
+*.aab
+*.exe
+*.zip
+*.pdf
+cloudtune_guide_*.png
+
+# Backup / temporary files
+*.bak
+*.bak_*
+*.tmp
+*.orig
+
+# Python / IDE / OS
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
