@@ -41,7 +41,6 @@ CloudTune is a clean, self-owned offline music ecosystem built for lossless libr
 
 ## Screenshots
 
-> Drop your screenshots into `docs/screenshots/` using the filenames below and they will appear automatically.
 
 | Windows Desktop Player | Android Player & Car Mode |
 | :---: | :---: |
@@ -111,5 +110,4 @@ Released under the **[MIT License](LICENSE)**.
 
 If CloudTune improves your offline listening or daily drive, consider giving the repo a **Star ⭐** or optionally buying the author a coffee:
 
-- ☕ **Ko-fi**: [https://ko-fi.com/your-handle](https://ko-fi.com/your-handle) *(replace with your Ko-fi link)*
-- ⚡ **Afdian (爱发电)**: [https://afdian.com/a/your-handle](https://afdian.com/a/your-handle) *(replace with your Afdian link)*
+- ☕ **Ko-fi**: [https://ko-fi.com/ngzhexuan](https://ko-fi.com/ngzhexuan)
