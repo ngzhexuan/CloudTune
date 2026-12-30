@@ -111,5 +111,4 @@ Windows 端与 Android 端均内置轻量中英双语界面（默认中文）：
 
 如果云韵音乐让你的本地无损听歌和开车体验更顺心，欢迎点一颗 **Star ⭐**，或通过以下方式请作者喝杯咖啡（纯属自愿，不影响任何功能）：
 
-- ☕ **Ko-fi**：[https://ko-fi.com/your-handle]([https://ko-fi.com/your-handle](https://ko-fi.com/ngzhexuan)) *(替换为你的 Ko-fi 链接)*
-- ⚡ **爱发电**：[https://afdian.com/a/your-handle](https://afdian.com/a/your-handle) *(替换为你的爱发电链接)*
+- ☕ **Ko-fi**: [https://ko-fi.com/ngzhexuan](https://ko-fi.com/ngzhexuan)
